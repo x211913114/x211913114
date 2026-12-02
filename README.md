@@ -6,7 +6,7 @@ Interested in quantitative development, financial markets, systems programming a
 
 ### 🔧 Languages
 
-Python · C++ · Java
+'Python' · 'C++' · 'Java'
 
 ---
 
