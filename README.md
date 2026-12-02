@@ -10,13 +10,6 @@ Interested in quantitative development, financial markets, systems programming a
 
 ---
 
-### 🌱 Currently
-
-- **Learning:** …
-- **Building:** …
-
----
-
 ### 📫 Connect
 
 - **LinkedIn:** [Usman Hussain](https://www.linkedin.com/in/x211913114/)
