@@ -4,21 +4,20 @@ Computer Science Graduate | Aspiring Quantitative Developer
 
 Interested in quantitative development, financial markets, systems programming and algorithmic problem-solving.
 
-**Technologies:** `C++` · `Python` · `SQL` · `Git`
+### 🔧 Languages
+
+Python · C++ · Java
 
 ---
 
-### Areas of Interest
+### 🌱 Currently
 
-- Quantitative Development
-- Algorithmic Trading
-- Market Microstructure
-- Data Structures & Algorithms
-- High-Performance Computing
-- Financial Modelling
+- **Learning:** …
+- **Building:** …
 
 ---
 
-### Connect
+### 📫 Connect
 
 - **LinkedIn:** [Usman Hussain](https://www.linkedin.com/in/x211913114/)
+- **Email:** [s.u.hussain@icloud.com](mailto:s.u.hussain@icloud.com)
