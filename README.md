@@ -1,12 +1,10 @@
 # usman hussain
 
-Computer Science Graduate | Aspiring Quantitative Developer
-
-Interested in quantitative development, financial markets, systems programming and algorithmic problem-solving.
+Aspiring Quant Dev
 
 ### 🔧 Languages
 
-`Python` · `C++` · `Java`
+`Python` · `C++`
 
 ---
 
