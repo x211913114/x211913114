@@ -1,4 +1,4 @@
-# Usman Hussain
+# usman hussain
 
 Computer Science Graduate | Aspiring Quantitative Developer
 
